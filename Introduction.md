@@ -23,6 +23,7 @@ Components of learning are:
                  good formula for credit approval.
      
 [[https://www.pastepic.xyz/image/0UxQf]]
+![sfs](https://www.pastepic.xyz/image/0UxQf)
 
 
 
