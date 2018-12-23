@@ -16,8 +16,9 @@ Answer:
 Components of learning are:
      1. Input: x
      2. Output: y
-     3. Target function: f : X -> Y
+     3. Target function: f : X -> Y (ideal formula)
      4. Data: (x_{1}, y_{1}),(x_{2},y_{2}), .... ,(x_{N} ,y_{N})
+     5. Hypothesis: g : X → Y (formula to be used )
 
      An example: Consider a situation where a bank uses historical records of previous customers to figure out a
                  good formula for credit approval:
