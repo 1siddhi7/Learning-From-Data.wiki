@@ -21,7 +21,6 @@ Components of learning are:
 
      An example: Consider a situation where a bank uses historical records of previous customers to figure out a
                  good formula for credit approval.
-![s](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj6_8TjvbbfAhWQ26QKHRgCCpwQjRx6BAgBEAU&url=https%3A%2F%2Fnewtonmasterofscience.wordpress.com%2F2013%2F12%2F31%2Fcaltech-machine-learning-ml-lecture-1-notes-cs-156%2F&psig=AOvVaw0ToYdL7vK_qw9nujvvVHnd&ust=1545672724904875)
 
 
 
