@@ -1,1 +1,1 @@
-Perceptron Learning model is one of the simplest learning models we can think of.
+Perceptron Learning model is one of the simplest learning models we can think of. As long as the data set(two-class data set) is linearly separable, perceptron model is guaranteed to generate a final hypothesis that classifies all the training examples correctly. 
