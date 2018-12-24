@@ -1,0 +1,1 @@
+Perceptron Learning model is one of the simplest learning models we can think of.
