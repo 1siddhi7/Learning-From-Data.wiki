@@ -41,3 +41,9 @@ And update the weight vector : w = w +  y<sub>n</sub>x<sub>n</sub>
 Continue updating the weight vector till there is no misclassified point in the training data set. The perceptron model is guaranteed to converge if the dataset is linearly separable.
 
 [Here](https://github.com/1siddhi7/Learning-From-Data/blob/master/perceptron%20learning%20algorithm/pla.py) is the python implementation of the same.
+
+The plot of **error vs no. of iterations**:
+
+![errorvsiterations](https://github.com/1siddhi7/Learning-From-Data/blob/master/perceptron%20learning%20algorithm/errorvsiteration.png)
+
+Note: You may get a different plot (with possibly different number of iterations to converge) as the training data is randomly selected from the entire dataset. Also, although the error finally converges to 0, it does not continuously decrease at each iteration because while updating the weight vector to take care of a particular misclassified point, we may mess up other already classified points.
