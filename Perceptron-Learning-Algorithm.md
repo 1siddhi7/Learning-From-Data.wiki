@@ -1,4 +1,4 @@
-Perceptron Learning model is one of the simplest learning models we can think of. As long as the data set(two-class data set) is linearly separable, perceptron model is guaranteed to generate a final hypothesis that classifies all the training examples correctly. 
+Perceptron Learning model is one of the simplest learning models we can think of. As long as the data set (two-class data set) is linearly separable, perceptron model is guaranteed to generate a final hypothesis that classifies all the training examples correctly. 
 
 I have implemented the perceptron model to classify the iris plants as "Iris-setosa" or not. The [iris data set](https://github.com/1siddhi7/Learning-From-Data/blob/master/perceptron%20learning%20algorithm/iris.data.txt) contains 3 classes of 50 instances each, where each class refers to a type of iris plant. One class(Iris-setosa) is linearly separable from the other 2; the latter are NOT linearly separable from each other. 
 
@@ -47,3 +47,5 @@ The plot of **error vs no. of iterations**:
 ![errorvsiterations](https://github.com/1siddhi7/Learning-From-Data/blob/master/perceptron%20learning%20algorithm/errorvsiteration.png)
 
 Note: You may get a different plot (with possibly different number of iterations to converge) as the training data is randomly selected from the entire dataset. Also, although the error finally converges to 0, it does not continuously decrease at each iteration because while updating the weight vector to take care of a particular misclassified point, we may mess up other already classified points.
+
+
