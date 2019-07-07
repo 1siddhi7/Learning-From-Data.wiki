@@ -16,4 +16,5 @@ This concept demonstrated on the two-layer neural network model applied on CIFAR
 
 ![e_vs_reg.png](https://github.com/1siddhi7/Learning-From-Data/blob/master/assignment2/e_vs_reg.png)
 
-
+I have modified [assignment 2 of Stanford CS class CS231n](http://cs231n.github.io/assignments2019/assignment2/) to demonstrate the above concepts.
+[Here](https://github.com/1siddhi7/Learning-From-Data/blob/master/assignment2/FullyConnectedNets.ipynb) is the IPython notebook of the same.
