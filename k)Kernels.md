@@ -4,7 +4,15 @@ But, for classification of data that is not linearly separable, we can transform
 
 Kernel is simply a function that takes 2 vectors in the original space and gives the inner product between them in the transformed space.
 
-Some popularly used kernels are:
-1.)RBF kernel (where we transform the vectors into an infinite-dimensional space!!)</br>
+Some popularly used kernels are:<br/>
+1.)RBF kernel (where we transform the vectors into an infinite-dimensional space!!)<br/>
 2.)polynomial kernel
+
+I have applied SVM model (with rbf kernel) to predict India/non-India from (x, y) location of pixel in [this](https://github.com/1siddhi7/Learning-From-Data/blob/master/Bias-variance%20tradeoff/india_map.jpeg) image downloaded from Wikipedia. As dataset, I have used [india_map.npy](https://github.com/1siddhi7/Learning-From-Data/blob/master/Bias-variance%20tradeoff/india_map.npy) file created from the above mentioned image. [Here](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/kernel.py) is the python implementation of the same.
+
+Out of a total of 293000 data points, by just using 30000 examples for training, I was able to get an accuracy score of 0.98 in the full dataset. 
+
+I have plotted a decision boundary after training the above mentioned model; for each point in the dataset, if the model predicts +1 (i.e., in India), I marked that point green and if the model predicts -1, I marked that point red.<br/>
+The below plot shows that SVM with rbf kernel performs very good classification for this data.
+
 ![decision_boundary](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/decision_boundary.png) 
