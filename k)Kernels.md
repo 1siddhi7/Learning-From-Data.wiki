@@ -16,3 +16,6 @@ I have plotted a decision boundary after training the above mentioned model; for
 The below plot shows that SVM with rbf kernel performs very good classification for this data.
 
 ![decision_boundary](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/decision_boundary.png) 
+
+I had also tried to use polynomial kernel to perform this classification but couldn't get satisfactory result.
+After twisting and tweaking the parameters, I got maximum accuracy score of about 0.71 (but a decision boundary which was completely red, making it highly unsatisfactory). Also, the program with polynomial kernel took a long time to execute as compared to rbf. 
