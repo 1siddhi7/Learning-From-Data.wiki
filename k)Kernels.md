@@ -22,6 +22,7 @@ In SVM, support vectors are the vectors that define the separating hyperplane. T
 ![support vectors](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/support_vectors.png) 
 
 The following plot shows the change in accuracy score of the model with a change in the value of gamma.
+
 ![plot_kernels](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/plot_kernels.png) 
 
 It can be observed from the above plot that for smaller values of gamma (i.e., left side of the graph), the accuracy score is lower and for higher values of gamma (i.e., right side of the graph), the training score is high but the testing score decreases exhibiting overfitting. We need to find a good compromise point in the middle using cross-validation.
