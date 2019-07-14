@@ -13,9 +13,18 @@ I have applied SVM model (with rbf kernel) to predict India/non-India from (x, y
 Out of a total of 293000 data points, by just using 30000 examples for training, I was able to get an accuracy score of 0.98 in the full dataset. 
 
 I have plotted a decision boundary after training the above mentioned model; for each point in the dataset, if the model predicts +1 (i.e., in India), I marked that point green and if the model predicts -1, I marked that point red.<br/>
-The below plot shows that SVM with rbf kernel performs very good classification for this data.
+The following plot shows that SVM with rbf kernel performs very good classification for this data.
 
 ![decision_boundary](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/decision_boundary.png) 
+
+In SVM, support vectors are the vectors that define the separating hyperplane. The following plot shows the decision boundary plotted with the support vectors:
+
+![support vectors](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/support_vectors.png) 
+
+The following plot shows the change in accuracy score of the model with a change in the value of gamma.
+![plot_kernels](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/plot_kernels.png) 
+
+It can be observed from the above plot that for smaller values of gamma (i.e., left side of the graph), the accuracy score is lower and for higher values of gamma (i.e., right side of the graph), the training score is high but the testing score decreases exhibiting overfitting. We need to find a good compromise point in the middle using cross-validation.
 
 I had also tried to use polynomial kernel to perform this classification but couldn't get satisfactory result.
 After twisting and tweaking the parameters, I got maximum accuracy score of about 0.71 (but a decision boundary which was completely red, making it highly unsatisfactory). Also, the program with polynomial kernel took a long time to execute as compared to rbf. 
