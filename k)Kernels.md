@@ -10,7 +10,7 @@ Some popularly used kernels are:<br/>
 
 I have applied SVM model (with rbf kernel) to predict India/non-India from (x, y) location of pixel in [this](https://github.com/1siddhi7/Learning-From-Data/blob/master/Bias-variance%20tradeoff/india_map.jpeg) image downloaded from Wikipedia. As dataset, I have used [india_map.npy](https://github.com/1siddhi7/Learning-From-Data/blob/master/Bias-variance%20tradeoff/india_map.npy) file created from the above mentioned image. [Here](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/kernel.py) is the python implementation of the same.
 
-Out of a total of 293000 data points, by just using 30000 examples for training, I was able to get an accuracy score of 0.98 in the full dataset. 
+Out of a total of 293000 data points, by just using 25000 examples for training, I was able to get an accuracy score of 0.98 in the full dataset. 
 
 I have plotted a decision boundary after training the above mentioned model; for each point in the dataset, if the model predicts +1 (i.e., in India), I marked that point green and if the model predicts -1, I marked that point red.<br/>
 The following plot shows that SVM with rbf kernel performs very good classification for this data.
