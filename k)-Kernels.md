@@ -21,7 +21,7 @@ In SVM, support vectors are the vectors that define the separating hyperplane. T
 
 ![support vectors](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/support_vectors.png) 
 
-The following plot shows the change in accuracy score of the model with a change in the value of gamma.
+The following plot shows the change in accuracy score of the model with a change in the value of gamma. Here,  gamma is the kernel coefficient: it defines how much influence a single training example has. The larger gamma is, the closer other examples must be to be affected.
 
 ![plot_kernels](https://github.com/1siddhi7/Learning-From-Data/blob/master/Kernels/plot_kernels.png) 
 
