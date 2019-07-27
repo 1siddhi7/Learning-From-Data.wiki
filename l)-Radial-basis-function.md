@@ -21,8 +21,11 @@ Comparing [SVM with RBF kernel](https://github.com/1siddhi7/Learning-From-Data/w
 
 I have applied RBF model to predict India/non-India from (x, y) location of pixel in [this](https://github.com/1siddhi7/Learning-From-Data/blob/master/Bias-variance%20tradeoff/india_map.jpeg) image downloaded from Wikipedia. As dataset, I have used [india_map.npy](https://github.com/1siddhi7/Learning-From-Data/blob/master/Bias-variance%20tradeoff/india_map.npy) file created from the above mentioned image.
 <br/>[Here](https://github.com/1siddhi7/Learning-From-Data/blob/master/rbf/rbf_k_centers.py) is the python implementation of the same.
-<br/>Here I have taken K = 5896, (i.e., the number of support vectors obtained by training using SVM) and &gamma; = 177.82 (cross-validated value of &gamma; obtained by training using SVM). I was able to get an accuracy score of 0.98 on the full dataset!
+<br/>Here I have taken K = 5896, (i.e., the number of support vectors obtained by training using SVM) and &gamma; = 177.82 (cross-validated value of &gamma (gamma); obtained by training using SVM). I was able to get an accuracy score of 0.98 on the full dataset!
 
 The following plot shows that this model performs very good classification for this data.
 
 ![decision_boundary](https://github.com/1siddhi7/Learning-From-Data/blob/master/rbf/decision_boundary_kcenters.png)
+
+
+![plot.png](https://github.com/1siddhi7/Learning-From-Data/blob/master/rbf/1.png)
